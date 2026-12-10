@@ -48,6 +48,7 @@ Solve Leet-Code Problem
 | [1838-frequency-of-the-most-frequent-element](https://github.com/pushpendu02/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2965-find-missing-and-repeated-values](https://github.com/pushpendu02/DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/pushpendu02/DSA/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3379-transformed-array](https://github.com/pushpendu02/DSA/tree/master/3379-transformed-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -192,6 +193,7 @@ Solve Leet-Code Problem
 | [0054-spiral-matrix](https://github.com/pushpendu02/DSA/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/pushpendu02/DSA/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/pushpendu02/DSA/tree/master/0867-transpose-matrix) |
+| [3379-transformed-array](https://github.com/pushpendu02/DSA/tree/master/3379-transformed-array) |
 ## Stack
 |  |
 | ------- |
